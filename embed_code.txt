@@ -1,0 +1,8 @@
+Video URL:
+https://hinduja2w.github.io/player/?list=https://raw.githubusercontent.com/hinduja2w/1a2c8f85662928c7/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://hinduja2w.github.io/player/?list=https://raw.githubusercontent.com/hinduja2w/1a2c8f85662928c7/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (PIKAHD.COM): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ab0d2a5f03dc2324_eng_0.ass

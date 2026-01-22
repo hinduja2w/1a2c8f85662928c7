@@ -1,0 +1,222 @@
+[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.29,0:00:25.20,Default,,0,0,0,,Anyone here who is not\Nfollowing this animation?
+Dialogue: 0,0:00:30.41,0:00:34.37,Default,,0,0,0,,Richman, what... what are you doing?
+Dialogue: 0,0:00:34.37,0:00:38.20,Default,,0,0,0,,I understand it now, finally.
+Dialogue: 0,0:00:38.20,0:00:41.25,Default,,0,0,0,,Our real enemy is not\Nthe Sun's descendants.
+Dialogue: 0,0:00:41.25,0:00:43.29,Default,,0,0,0,,It's that sidekick.
+Dialogue: 0,0:00:43.29,0:00:47.41,Default,,0,0,0,,He is the real wolf\Npretending to be a dog.
+Dialogue: 0,0:00:47.41,0:00:50.16,Default,,0,0,0,,But you can't destroy\Nthe human world like that.
+Dialogue: 0,0:00:50.16,0:00:51.00,Default,,0,0,0,,We must conquer it.
+Dialogue: 0,0:00:51.00,0:00:55.50,Default,,0,0,0,,My counsellor, let him go.
+Dialogue: 0,0:00:55.50,0:00:56.62,Default,,0,0,0,,Well...
+Dialogue: 0,0:00:58.54,0:01:00.41,Default,,0,0,0,,Yes, Your Majesty.
+Dialogue: 0,0:01:00.41,0:01:02.20,Default,,0,0,0,,Thank you...
+Dialogue: 0,0:01:03.58,0:01:05.08,Default,,0,0,0,,...Your Majesty.
+Dialogue: 0,0:01:08.62,0:01:11.25,Default,,0,0,0,,This time I'm on it personally.
+Dialogue: 0,0:01:11.25,0:01:13.58,Default,,0,0,0,,I will not miss it again.
+Dialogue: 0,0:01:16.45,0:01:21.37,Default,,0,0,0,,While I die, I will drag the\Nhuman world along with me.
+Dialogue: 0,0:01:43.50,0:01:47.54,Default,,0,0,0,,{\an8}"Songhai Department Store"
+Dialogue: 0,0:01:58.45,0:01:59.70,Default,,0,0,0,,{\an8}"Little Raccoon"
+Dialogue: 0,0:02:11.33,0:02:13.29,Default,,0,0,0,,Richman.
+Dialogue: 0,0:02:13.29,0:02:17.91,Default,,0,0,0,,My counsellor,\Nlight the dimensional lamps.
+Dialogue: 0,0:02:17.91,0:02:21.41,Default,,0,0,0,,Yes, Your Majesty.
+Dialogue: 0,0:02:28.16,0:02:29.58,Default,,0,0,0,,Brother Wang,
+Dialogue: 0,0:02:29.58,0:02:32.33,Default,,0,0,0,,it's not easy to come\Nup to Fort Skyloop.
+Dialogue: 0,0:02:32.33,0:02:34.58,Default,,0,0,0,,Why don't we hang around here\Nfor a while before we go back?
+Dialogue: 0,0:02:40.25,0:02:41.41,Default,,0,0,0,,Let's go, Brother Wang.
+Dialogue: 0,0:02:46.33,0:02:48.83,Default,,0,0,0,,I have a strange feeling.
+Dialogue: 0,0:02:48.83,0:02:50.75,Default,,0,0,0,,What happened to us?
+Dialogue: 0,0:02:50.75,0:02:52.00,Default,,0,0,0,,We've...
+Dialogue: 0,0:02:52.00,0:02:53.45,Default,,0,0,0,,...become three-dimensional.
+Dialogue: 0,0:02:53.45,0:02:54.83,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:02:54.83,0:02:57.04,Default,,0,0,0,,It is still normal outside the window.
+Dialogue: 0,0:03:06.62,0:03:12.70,Default,,0,0,0,,{\an8}"Adapted from the story of the same\Ntitle by author Ku Xuan from\NChinese Qidian Website of Yuewen Group"\N"The Daily Life of the Immortal King"
+Dialogue: 0,0:04:37.25,0:04:39.91,Default,,0,0,0,,{\an8}"The Daily Life of the Immortal King\NSeason 2"
+Dialogue: 0,0:04:40.16,0:04:43.58,Default,,0,0,0,,{\an8}"Episode Eleven: The Coming"
+Dialogue: 0,0:04:49.08,0:04:52.16,Default,,0,0,0,,Why didn't you set up a spiritual\Nformation and have this meeting online?
+Dialogue: 0,0:04:52.16,0:04:54.95,Default,,0,0,0,,I was practicing cultivation\Nhard in my retreat.
+Dialogue: 0,0:04:54.95,0:04:58.70,Default,,0,0,0,,I almost got bewitched breaking\Nout of retreat all of a sudden.
+Dialogue: 0,0:04:58.70,0:05:00.58,Default,,0,0,0,,It must have been the interferences\Nfrom the meteor shower
+Dialogue: 0,0:05:00.58,0:05:03.00,Default,,0,0,0,,that cut communications\Nfrom Fort Skyloop.
+Dialogue: 0,0:05:03.00,0:05:05.50,Default,,0,0,0,,It's such a critical moment\Nand you only think of you retreat.
+Dialogue: 0,0:05:05.50,0:05:08.12,Default,,0,0,0,,The demons are rushing\Nto the human world.
+Dialogue: 0,0:05:09.75,0:05:11.87,Default,,0,0,0,,Send the Seven-Star Squad.
+Dialogue: 0,0:05:11.87,0:05:14.87,Default,,0,0,0,,What does the Department\Nof Cultivation feed you for?
+Dialogue: 0,0:05:14.87,0:05:17.83,Default,,0,0,0,,Most of the squad members\Nare busy evacuating citizens.
+Dialogue: 0,0:05:17.83,0:05:20.16,Default,,0,0,0,,They can't launch an\Neffective counter strike for now.
+Dialogue: 0,0:05:20.16,0:05:23.00,Default,,0,0,0,,Are we just going to\Nsit here, to be beaten?
+Dialogue: 0,0:05:23.00,0:05:24.95,Default,,0,0,0,,I've got a plan, but--
+Dialogue: 0,0:05:24.95,0:05:26.29,Default,,0,0,0,,Say it.
+Dialogue: 0,0:05:28.62,0:05:30.79,Default,,0,0,0,,The spatial crack through which\Nthe demons invade us this time
+Dialogue: 0,0:05:30.79,0:05:33.08,Default,,0,0,0,,is right above Faction 60.
+Dialogue: 0,0:05:33.08,0:05:36.83,Default,,0,0,0,,And on the schoolyard is a\Ndoom breaking formation I set up.
+Dialogue: 0,0:05:36.83,0:05:39.75,Default,,0,0,0,,Three months ago in this formation,\Na cultivation practitioner
+Dialogue: 0,0:05:39.75,0:05:41.62,Default,,0,0,0,,initiated unbelievable\Nthunder strikes.
+Dialogue: 0,0:05:41.62,0:05:42.75,Default,,0,0,0,,Do you mean
+Dialogue: 0,0:05:42.75,0:05:44.58,Default,,0,0,0,,if we find a powerful\Ncultivation practitioner
+Dialogue: 0,0:05:44.58,0:05:46.37,Default,,0,0,0,,and put him in the formation\Nto function as a battery,
+Dialogue: 0,0:05:46.37,0:05:49.58,Default,,0,0,0,,we'll be able to initiate\Nthunders and kill the demons?
+Dialogue: 0,0:05:49.58,0:05:50.87,Default,,0,0,0,,That's right.
+Dialogue: 0,0:05:50.87,0:05:53.45,Default,,0,0,0,,This plan requires\Nmassive spiritual energy.
+Dialogue: 0,0:05:53.45,0:05:54.08,Default,,0,0,0,,However, we've lost contact\Nwith world's No. 1 practitioner
+Dialogue: 0,0:05:54.08,0:05:55.37,Default,,0,0,0,,{\an8}"World's No. 1 Practitioner"
+Dialogue: 0,0:05:54.08,0:05:55.37,Default,,0,0,0,,However, we've lost contact\Nwith world's No. 1 practitioner
+Dialogue: 0,0:05:55.37,0:05:57.25,Default,,0,0,0,,{\an8}"World's No. 1 Practitioner"
+Dialogue: 0,0:05:55.37,0:05:57.25,Default,,0,0,0,,who has excessive spiritual energy.
+Dialogue: 0,0:05:57.25,0:06:00.70,Default,,0,0,0,,{\an8}"World's No. 1 Practitioner"
+Dialogue: 0,0:05:57.25,0:06:00.70,Default,,0,0,0,,What do we need that coward for?\NHe never shows up.
+Dialogue: 0,0:06:00.70,0:06:02.50,Default,,0,0,0,,You want spiritual energy,
+Dialogue: 0,0:06:02.50,0:06:05.12,Default,,0,0,0,,and I have it.
+Dialogue: 0,0:06:05.12,0:06:07.54,Default,,0,0,0,,But your status is not high\Nenough to be world's No. 1.
+Dialogue: 0,0:06:07.54,0:06:08.70,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:06:08.70,0:06:10.91,Default,,0,0,0,,I'll show it to you
+Dialogue: 0,0:06:10.91,0:06:15.33,Default,,0,0,0,,that I am as good as\Nthis No. 1 practitioner.
+Dialogue: 0,0:06:21.41,0:06:23.16,Default,,0,0,0,,Go, Ocean.
+Dialogue: 0,0:06:30.95,0:06:33.16,Default,,0,0,0,,Ocean has completed a loop.
+Dialogue: 0,0:06:33.16,0:06:34.20,Default,,0,0,0,,That means
+Dialogue: 0,0:06:34.20,0:06:37.25,Default,,0,0,0,,we cannot get out of this\Npassage, forward or backward.
+Dialogue: 0,0:06:37.25,0:06:38.91,Default,,0,0,0,,Let's try the sides.
+Dialogue: 0,0:06:38.91,0:06:39.87,Default,,0,0,0,,Sides?
+Dialogue: 0,0:06:41.45,0:06:43.50,Default,,0,0,0,,I'll break through the wall.
+Dialogue: 0,0:06:43.50,0:06:45.87,Default,,0,0,0,,But it's outer space outside the wall.
+Dialogue: 0,0:06:45.87,0:06:47.16,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:06:47.16,0:06:49.16,Default,,0,0,0,,The Guardian Light will protect you.
+Dialogue: 0,0:06:59.41,0:07:01.45,Default,,0,0,0,,Great. There's a passage next door.
+Dialogue: 0,0:07:02.95,0:07:05.29,Default,,0,0,0,,Wait a minute.\NThere's somebody over there.
+Dialogue: 0,0:07:06.58,0:07:09.12,Default,,0,0,0,,This is... This is impossible.
+Dialogue: 0,0:07:09.12,0:07:11.04,Default,,0,0,0,,What is going on?
+Dialogue: 0,0:07:11.04,0:07:12.95,Default,,0,0,0,,We are trapped in a spatial cycle.
+Dialogue: 0,0:07:14.16,0:07:15.79,Default,,0,0,0,,What are we going to do?
+Dialogue: 0,0:07:15.79,0:07:19.58,Default,,0,0,0,,Jingke could break the\Ndimensional wall if he were here.
+Dialogue: 0,0:07:21.62,0:07:26.04,Default,,0,0,0,,Master, why did you throw me so far?
+Dialogue: 0,0:07:26.04,0:07:29.83,Default,,0,0,0,,My counsellor's\Ndimensional seal is a wonder.
+Dialogue: 0,0:07:29.83,0:07:32.83,Default,,0,0,0,,It traps our greatest threat\Nfrom the human world
+Dialogue: 0,0:07:32.83,0:07:36.66,Default,,0,0,0,,with just 3,090 dimensional lamps.
+Dialogue: 0,0:07:36.66,0:07:39.66,Default,,0,0,0,,My noble Emperor of Demons, Sire,
+Dialogue: 0,0:07:39.66,0:07:42.20,Default,,0,0,0,,Apart from dimensional\Nspiritual treasures,
+Dialogue: 0,0:07:42.20,0:07:47.00,Default,,0,0,0,,nothing can break my\Nthree-dimensional seal.
+Dialogue: 0,0:07:47.00,0:07:52.41,Default,,0,0,0,,But 30 of the lamps were\Nknocked over accidentally.
+Dialogue: 0,0:07:52.41,0:07:58.08,Default,,0,0,0,,The remaining 3,060 lamps cannot power\Nthe formation to its full function.
+Dialogue: 0,0:07:58.08,0:08:00.62,Default,,0,0,0,,Just a few lamps.
+Dialogue: 0,0:08:00.62,0:08:02.62,Default,,0,0,0,,No hurt will be done.
+Dialogue: 0,0:08:02.62,0:08:05.95,Default,,0,0,0,,How is the battle going\Non in the human world?
+Dialogue: 0,0:08:33.33,0:08:34.16,Default,,0,0,0,,Master Zhuo,
+Dialogue: 0,0:08:34.16,0:08:36.50,Default,,0,0,0,,you have successfully\Nattracted the demons' hatred.
+Dialogue: 0,0:08:37.75,0:08:39.25,Default,,0,0,0,,Have the civilians\Nbeen evacuated?
+Dialogue: 0,0:08:39.25,0:08:41.04,Default,,0,0,0,,Almost.
+Dialogue: 0,0:08:41.04,0:08:42.00,Default,,0,0,0,,And the doom breaking formation?
+Dialogue: 0,0:08:42.00,0:08:43.45,Default,,0,0,0,,Is it ready?
+Dialogue: 0,0:08:43.45,0:08:45.50,Default,,0,0,0,,Construction will be completed soon.\NWe just need to wait...
+Dialogue: 0,0:08:47.16,0:08:50.25,Default,,0,0,0,,Hello? A-34. Hello?
+Dialogue: 0,0:08:50.25,0:08:52.37,Default,,0,0,0,,A huge portal formation has\Njust appeared above Songhai.
+Dialogue: 0,0:08:52.37,0:08:55.54,Default,,0,0,0,,Thousands of demons are rushing\Nin through this spatial crack.
+Dialogue: 0,0:08:55.54,0:08:59.12,Default,,0,0,0,,At the moment, the Seven-Star Squad\Nis fighting the demons in the urban area.
+Dialogue: 0,0:08:59.12,0:09:00.79,Default,,0,0,0,,All citizens, please follow\Nthe Squad's instructions
+Dialogue: 0,0:09:00.79,0:09:02.62,Default,,0,0,0,,and evacuate the central area.
+Dialogue: 0,0:09:03.29,0:09:06.83,Default,,0,0,0,,We must go now, darling.
+Dialogue: 0,0:09:06.83,0:09:09.54,Default,,0,0,0,,Lingling. Where is Lingling?
+Dialogue: 0,0:09:09.54,0:09:12.00,Default,,0,0,0,,You're not supposed\Nto worry about him.
+Dialogue: 0,0:09:12.00,0:09:13.25,Default,,0,0,0,,Sounds right.
+Dialogue: 0,0:09:16.54,0:09:19.33,Default,,0,0,0,,Back to where we started.
+Dialogue: 0,0:09:19.33,0:09:21.12,Default,,0,0,0,,Brother Wang,
+Dialogue: 0,0:09:21.12,0:09:23.75,Default,,0,0,0,,are we going to be trapped\Nhere for the rest of our life?
+Dialogue: 0,0:09:23.75,0:09:25.08,Default,,0,0,0,,Moreover,
+Dialogue: 0,0:09:25.08,0:09:26.95,Default,,0,0,0,,even if we were able to get out of here,
+Dialogue: 0,0:09:26.95,0:09:30.66,Default,,0,0,0,,the human world would\Nhave been destroyed.
+Dialogue: 0,0:09:30.66,0:09:32.91,Default,,0,0,0,,I got it.
+Dialogue: 0,0:09:32.91,0:09:33.75,Default,,0,0,0,,You got what?
+Dialogue: 0,0:09:33.75,0:09:36.04,Default,,0,0,0,,{\an8}"Setup"\N"Visual | Interface | Audio | Operation"
+Dialogue: 0,0:09:33.75,0:09:36.04,Default,,0,0,0,,I've pulled up the control panel.
+Dialogue: 0,0:09:36.54,0:09:39.33,Default,,0,0,0,,Control panel. What is it?
+Dialogue: 0,0:09:39.33,0:09:40.79,Default,,0,0,0,,Edit.
+Dialogue: 0,0:09:40.79,0:09:41.79,Default,,0,0,0,,Polygon.
+Dialogue: 0,0:09:55.45,0:09:58.83,Default,,0,0,0,,Brother Wang,\Nwe are high modulus now,
+Dialogue: 0,0:09:58.83,0:10:01.04,Default,,0,0,0,,and our actions are smooth like silk.
+Dialogue: 0,0:10:03.79,0:10:05.25,Default,,0,0,0,,I‘ve adjusted to\Nhighest picture quality
+Dialogue: 0,0:10:05.25,0:10:07.37,Default,,0,0,0,,and removed the limit on frame rate.
+Dialogue: 0,0:10:08.41,0:10:09.75,Default,,0,0,0,,Wait.
+Dialogue: 0,0:10:11.25,0:10:12.58,Default,,0,0,0,,What is happening now down there?
+Dialogue: 0,0:10:22.08,0:10:25.41,Default,,0,0,0,,You foolish humans. You are surrounded.
+Dialogue: 0,0:10:25.41,0:10:28.54,Default,,0,0,0,,Put down your weapons\Nand surrender to me.
+Dialogue: 0,0:10:28.54,0:10:30.16,Default,,0,0,0,,Surrounded?
+Dialogue: 0,0:10:31.45,0:10:35.79,Default,,0,0,0,,Don't you see you are\Nthe ones that are surrounded?
+Dialogue: 0,0:10:46.41,0:10:50.37,Default,,0,0,0,,Thunders biblibablibo. Go!
+Dialogue: 0,0:10:58.37,0:11:01.50,Default,,0,0,0,,These are doom breaking\Nthunders of the highest level.
+Dialogue: 0,0:11:01.50,0:11:05.54,Default,,0,0,0,,They are catastrophic to you demons.
+Dialogue: 0,0:11:12.58,0:11:14.20,Default,,0,0,0,,Attention, Seven-Star Squad.
+Dialogue: 0,0:11:14.20,0:11:15.95,Default,,0,0,0,,Protect the great master.
+Dialogue: 0,0:11:15.95,0:11:17.29,Default,,0,0,0,,Yes.
+Dialogue: 0,0:11:20.25,0:11:21.41,Default,,0,0,0,,{\an8}"IMMORTAL"
+Dialogue: 0,0:11:22.16,0:11:23.70,Default,,0,0,0,,One of the great masters\Nis taking action.
+Dialogue: 0,0:11:23.70,0:11:25.00,Default,,0,0,0,,We will win soon.
+Dialogue: 0,0:11:25.00,0:11:26.91,Default,,0,0,0,,Something is not right.
+Dialogue: 0,0:11:26.91,0:11:27.95,Default,,0,0,0,,Brother Wang,
+Dialogue: 0,0:11:27.95,0:11:30.16,Default,,0,0,0,,how can we possibly lose\Nwith the thunders to our aid?
+Dialogue: 0,0:11:30.16,0:11:32.04,Default,,0,0,0,,They erected the flag.
+Dialogue: 0,0:11:34.62,0:11:37.04,Default,,0,0,0,,It's getting interesting.
+Dialogue: 0,0:11:48.54,0:11:50.00,Default,,0,0,0,,What the...
+Dialogue: 0,0:13:23.37,0:13:26.70,Default,,0,0,0,,Finished. All finished
+Dialogue: 0,0:13:26.70,0:13:29.66,Default,,0,0,0,,The world... is destroyed.
+Dialogue: 0,0:13:29.66,0:13:32.62,Default,,0,0,0,,Wait. It can still be saved.
+Dialogue: 0,0:13:33.91,0:13:35.04,Default,,0,0,0,,Brother Wang,
+Dialogue: 0,0:13:35.04,0:13:36.95,Default,,0,0,0,,we have tried it many times.
+Dialogue: 0,0:13:36.95,0:13:38.62,Default,,0,0,0,,We can't get out of here by lift.
+Dialogue: 0,0:13:38.62,0:13:39.75,Default,,0,0,0,,The lift is not the point.
+Dialogue: 0,0:13:42.58,0:13:43.70,Default,,0,0,0,,Brother Wang,
+Dialogue: 0,0:13:43.70,0:13:45.58,Default,,0,0,0,,what do you take off the mirror for?
+Dialogue: 0,0:13:48.00,0:13:51.50,Default,,0,0,0,,This seal is like a\N3D game in principle.
+Dialogue: 0,0:13:51.50,0:13:53.62,Default,,0,0,0,,The world as we see it\Nis rendered in real time.
+Dialogue: 0,0:13:56.00,0:13:59.12,Default,,0,0,0,,I see. No wonder it stuttered.
+Dialogue: 0,0:13:59.12,0:14:00.83,Default,,0,0,0,,There was some frame loss.
+Dialogue: 0,0:14:03.79,0:14:04.79,Default,,0,0,0,,I got it.
+Dialogue: 0,0:14:04.79,0:14:06.62,Default,,0,0,0,,If we overload the graphics card,
+Dialogue: 0,0:14:06.62,0:14:08.37,Default,,0,0,0,,the seal will crumble.
+Dialogue: 0,0:14:08.37,0:14:09.75,Default,,0,0,0,,That's right.
+Dialogue: 0,0:14:09.75,0:14:12.37,Default,,0,0,0,,What crashes rendering\Nmost effectively is...
+Dialogue: 0,0:14:12.37,0:14:13.50,Default,,0,0,0,,...a mirror.
+Dialogue: 0,0:14:17.04,0:14:19.79,Default,,0,0,0,,What... What is going on?
+Dialogue: 0,0:14:19.79,0:14:21.62,Default,,0,0,0,,It's working, Brother Wang.
+Dialogue: 0,0:14:21.62,0:14:23.08,Default,,0,0,0,,Frame loss is becoming\Nmore and more apparent.
+Dialogue: 0,0:14:24.50,0:14:27.00,Default,,0,0,0,,Sun Rong, call out your Ocean.
+Dialogue: 0,0:14:32.91,0:14:34.29,Default,,0,0,0,,Now I see it.
+Dialogue: 0,0:14:34.29,0:14:38.16,Default,,0,0,0,,Brother Wang wants to utilize\NOcean's particle effect.
+Dialogue: 0,0:14:38.16,0:14:39.08,Default,,0,0,0,,Damn it.
+Dialogue: 0,0:14:39.08,0:14:42.58,Default,,0,0,0,,Air cooling is not sufficient.
+Dialogue: 0,0:14:42.58,0:14:44.54,Default,,0,0,0,,Ray tracing...
+Dialogue: 0,0:14:44.54,0:14:45.45,Default,,0,0,0,,...on.
+Dialogue: 0,0:14:49.20,0:14:50.29,Default,,0,0,0,,What the...
+Dialogue: 0,0:14:51.95,0:14:54.20,Default,,0,0,0,,This is impossible.
+Dialogue: 0,0:14:54.20,0:14:59.37,Default,,0,0,0,,My 3060!
+Dialogue: 0,0:15:00.45,0:15:02.54,Default,,0,0,0,,We did it, Brother Wang.
+Dialogue: 0,0:15:02.54,0:15:04.41,Default,,0,0,0,,The spatial seal is removed.
+Dialogue: 0,0:15:04.41,0:15:06.95,Default,,0,0,0,,Sun Rong, wait here.
+Dialogue: 0,0:15:06.95,0:15:09.08,Default,,0,0,0,,I'm going to save the world.
+Dialogue: 0,0:15:09.08,0:15:12.20,Default,,0,0,0,,If you go back now,\Nyour identity will be revealed.
+Dialogue: 0,0:15:13.87,0:15:15.45,Default,,0,0,0,,I don't care.
+Dialogue: 0,0:15:15.45,0:15:16.70,Default,,0,0,0,,It's showdown time.
+Dialogue: 0,0:15:56.41,0:15:58.25,Default,,0,0,0,,Master.
+Dialogue: 0,0:15:58.25,0:16:00.20,Default,,0,0,0,,My master is back.
+Dialogue: 0,0:16:02.29,0:16:04.58,Default,,0,0,0,,The battle in Songhai\Ntook a sharp turn.
+Dialogue: 0,0:16:04.58,0:16:05.95,Default,,0,0,0,,The demon carrier\Nthat had just landed
+Dialogue: 0,0:16:05.95,0:16:09.00,Default,,0,0,0,,was sunk by a\Nmysterious practitioner.
+Dialogue: 0,0:16:09.00,0:16:10.62,Default,,0,0,0,,Who is he?
+Dialogue: 0,0:16:32.66,0:16:33.62,Default,,0,0,0,,Breaking news.
+Dialogue: 0,0:16:33.62,0:16:35.37,Default,,0,0,0,,The mysterious practitioner who\Nhad just sunk the demon carrier
+Dialogue: 0,0:16:35.37,0:16:37.41,Default,,0,0,0,,was taken away by a butterfly girl.
+Dialogue: 0,0:16:37.41,0:16:41.41,Default,,0,0,0,,Master. Where has he gone?
+
